@@ -26,7 +26,7 @@ Instagram: [@doldoldol.ai](https://www.instagram.com/doldoldol.ai/)
 | [Consistency](study/core/consistency.md) | 얼굴, 공간, 색을 여러 컷에서 똑같이 지키는 법 |
 | [Editing](study/core/editing.md) | 컷, 리듬, 전환, 음악, 세로 영상 마감 |
 | [Compositing](study/core/compositing.md) | 매트, 빛, 안개, 색 (시작 전) |
-| [Style](study/core/style.md) | 좋아하는 작품을 모으고 베끼며 내 스타일 찾기 (시작 전) |
+| [Style](study/core/style.md) | 좋아하는 작품을 모으고 베끼며 내 스타일 찾기 |
 
 ### Tools: 계속 바꾸는 것
 
