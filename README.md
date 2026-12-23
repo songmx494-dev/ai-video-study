@@ -13,11 +13,15 @@ Instagram: [@doldoldol.ai](https://www.instagram.com/doldoldol.ai/)
 | 02 | [The Swordswoman and the Black Dragon](works/02-the-swordswoman-and-the-black-dragon.md) | Wuxia Fantasy Action | 60s | 2026-11 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DfxC-ych9y7/) |
 | 01 | [One Last Cigarette](works/01-one-last-cigarette.md) | Noir Action | 60s | 2026-11 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DfuBGKOBTgu/) |
 
-## What I Learned
+## Study
 
-| No. | 가장 크게 배운 점 | 전체 |
-|---|---|---|
-| 04 | 음악의 드롭은 가장 센 장면에 맞춘다. | [5가지 모두 보기](works/04-ikkaku-vs-might-guy.md#what-i-learned) |
-| 03 | 같은 공간은 길게 한 번에 만든다. | [5가지 모두 보기](works/03-the-adult-i-dreamed-of.md#what-i-learned) |
-| 02 | 곡을 먼저 고르고 장면을 짠다. | [4가지 모두 보기](works/02-the-swordswoman-and-the-black-dragon.md#what-i-learned) |
-| 01 | 배경 참고 이미지에는 사람이 없어야 한다. | [3가지 모두 보기](works/01-one-last-cigarette.md#what-i-learned) |
+만들면서 배운 것과 찾아 공부한 것을 분야별로 정리합니다.
+
+| Topic | 내용 |
+|---|---|
+| [Models](study/models.md) | 영상 모델의 원리, 모델 비교, 언제 무엇을 쓰는지 |
+| [Prompting](study/prompting.md) | 쓰는 순서, 고쳐 쓴 예, 뽑기 전 확인할 것 |
+| [Consistency](study/consistency.md) | 얼굴, 공간, 색을 여러 컷에서 똑같이 지키는 법 |
+| [Editing](study/editing.md) | 컷, 리듬, 전환, 음악, 세로 영상 마감 |
+
+작품마다 배운 점은 각 작품 페이지에 있습니다.
