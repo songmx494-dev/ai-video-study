@@ -1,25 +1,26 @@
 # 04. Ikkaku vs. Might Guy
 
-잇카쿠 대 마이트 가이
+[Watch on Instagram](https://www.instagram.com/doldoldol.ai/reel/DhRvur2h8gI/)
 
-[인스타그램에서 보기](https://www.instagram.com/doldoldol.ai/reel/DhRvur2h8gI/)
-
-| 제작 | 장르 | 길이 | 도구 |
+| Date | Genre | Length | Tools |
 |---|---|---|---|
-| 2026-12 | 팬 영상, 코믹 액션 | 36초 | 영상·업스케일 Higgsfield |
+| 2026-12 | Fan-made, Comedy Action | 36s | Video & upscale: Higgsfield |
 
-## 내용
+## About
 
-블리치의 잇카쿠와 나루토의 마이트 가이가 밤의 전장에서 붙는다. 비공식 팬 영상이며, 캐릭터의 권리는 원작자에게 있다.
+Ikkaku from *Bleach* takes on Might Guy from *Naruto* on a battlefield at night. This is an unofficial fan-made video created with AI. All characters belong to their original creators.
 
 BLEACH © Tite Kubo / Shueisha  
 NARUTO © Masashi Kishimoto / Shueisha
 
-## 배운 것
+## What I Learned
 
-- 대사 입 모양은 소리를 먼저 정하고, 그 발음에 맞춰 입 그림을 골라 붙이면 맞는다.
-- 음악은 드롭이 터지는 순간을 영상에서 가장 센 장면에 맞춘다. 이번에는 8문이 열리는 20.5초에 맞췄다.
-- 대사가 나오는 동안은 음악을 낮추고, 끝은 3초쯤 서서히 줄인다. 뚝 끊기면 바로 티가 난다.
-- 가로 영상을 세로로 올리면 표지에 검은 띠가 생긴다. 표지는 세로로 꽉 채워 따로 만든다.
+| 막힌 점 | 배운 점 |
+|---|---|
+| 한 번 만든 영상 안에서도 잘 나온 컷과 아쉬운 컷이 섞였다 | 여러 번 만든 결과에서 좋은 컷만 골라 편집으로 합친다 |
+| 대사와 입 모양이 어긋났다 | 소리를 먼저 정하고, 그 발음에 맞춰 입 그림을 골라 붙인다 |
+| 음악을 어디에 맞출지 애매했다 | 드롭이 터지는 순간을 가장 센 장면에 맞춘다. 이번에는 8문이 열리는 20.5초였다 |
+| 음악 끝이 뚝 끊겼다 | 대사가 나오는 동안은 음악을 낮추고, 끝은 3초쯤 서서히 줄인다 |
+| 표지에 검은 띠가 생겼다 | 가로 영상이라도 표지는 세로로 꽉 채워 따로 만든다 |
 
-[목록으로](../README.md)
+[Back to list](../README.md)

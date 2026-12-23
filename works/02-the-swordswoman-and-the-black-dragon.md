@@ -1,22 +1,22 @@
 # 02. The Swordswoman and the Black Dragon
 
-광교 무림검객
+[Watch on Instagram](https://www.instagram.com/doldoldol.ai/reel/DfxC-ych9y7/)
 
-[인스타그램에서 보기](https://www.instagram.com/doldoldol.ai/reel/DfxC-ych9y7/)
-
-| 제작 | 장르 | 길이 | 도구 |
+| Date | Genre | Length | Tools |
 |---|---|---|---|
-| 2026-11 | 무협 액션 | 60초 | 이미지 GPT Image, Seedream / 영상 Seedance 2.5 (Higgsfield) / 업스케일 Topaz |
+| 2026-11 | Wuxia Fantasy Action | 60s | Images: GPT Image, Seedream / Video: Seedance 2.5 (Higgsfield) / Upscale: Topaz |
 
-## 내용
+## About
 
-운해 위 봉우리 사원에서 여검객이 이무기와 싸운다. 흑룡으로 각성한 상대에게 한 번 당한 뒤 숨겨 둔 힘으로 압도한다.
+High above a sea of clouds, a lone swordswoman fights a giant serpent at a mountaintop temple. It awakens as a black dragon and strikes her down once. Then she stops holding back.
 
-## 배운 것
+## What I Learned
 
-- 곡을 먼저 고르고, 곡이 고조되는 지점에 맞춰 장면을 짠다. 영상을 다 만들고 곡을 붙였더니 전투와 어긋났다.
-- 검기를 빛으로 묘사하면 네온과 번개가 붙는다. 벤 자국과 갈라지는 안개로 쓰는 편이 낫다.
-- 압도하는 장면에서는 상대 공격이 한 번도 닿지 않게 한다. 서로 주고받으면 대등한 싸움으로 보인다.
-- 앞 영상을 이어서 만들면 첫 프레임이 겹친다. 한 장 잘라 내고 붙인다.
+| 막힌 점 | 배운 점 |
+|---|---|
+| 영상을 다 만들고 곡을 붙였더니 전투와 어긋났다 | 곡을 먼저 고르고, 곡이 고조되는 지점에 맞춰 장면을 짠다 |
+| 검기를 빛으로 묘사했더니 네온과 번개가 붙었다 | 벤 자국과 갈라지는 안개로 묘사한다 |
+| 압도하는 장면이 대등한 싸움처럼 보였다 | 상대 공격이 한 번도 닿지 않게 한다 |
+| 이어서 만든 영상의 첫 프레임이 앞 영상과 겹쳤다 | 한 장 잘라 내고 붙인다 |
 
-[목록으로](../README.md)
+[Back to list](../README.md)

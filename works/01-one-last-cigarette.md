@@ -1,21 +1,21 @@
 # 01. One Last Cigarette
 
-마지막 한 개비
+[Watch on Instagram](https://www.instagram.com/doldoldol.ai/reel/DfuBGKOBTgu/)
 
-[인스타그램에서 보기](https://www.instagram.com/doldoldol.ai/reel/DfuBGKOBTgu/)
-
-| 제작 | 장르 | 길이 | 도구 |
+| Date | Genre | Length | Tools |
 |---|---|---|---|
-| 2026-11 | 누아르 액션 | 60초 | 이미지 GPT Image, Seedream / 영상 Seedance 2.5 (Higgsfield) / 업스케일 Topaz |
+| 2026-11 | Noir Action | 60s | Images: GPT Image, Seedream / Video: Seedance 2.5 (Higgsfield) / Upscale: Topaz |
 
-## 내용
+## About
 
-지하실 의자에 묶인 청부업자가 5년간 쫓던 빌런을 만나 판을 뒤집는다.
+A hitman tied to a chair in a basement finally faces the villain he has hunted for five years, and turns the tables.
 
-## 배운 것
+## What I Learned
 
-- 30초에 대사 12줄을 넣었더니 대본을 읽듯 빨라졌다. 7~9줄이 적당하다.
-- 배경 참고 이미지에는 사람이 없어야 한다. 사람이 찍힌 이미지를 썼더니 같은 인물이 둘 나왔다.
-- 조연 얼굴이 주인공과 섞이면 복면을 씌우는 게 가장 확실하다.
+| 막힌 점 | 배운 점 |
+|---|---|
+| 30초에 대사 12줄을 넣었더니 대본을 읽듯 빨라졌다 | 7~9줄로 줄이고, 대사 사이에 행동을 넣는다 |
+| 같은 인물이 화면에 둘 나왔다 | 배경 참고 이미지는 사람이 없는 것으로 따로 만든다 |
+| 부하 얼굴이 빌런과 똑같이 나왔다 | 조연에게 복면을 씌운다 |
 
-[목록으로](../README.md)
+[Back to list](../README.md)

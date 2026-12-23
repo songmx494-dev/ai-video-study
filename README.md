@@ -1,16 +1,23 @@
 # 돌멩e
 
-AI로 만든 짧은 영상과 만들면서 배운 것을 모아 둡니다.
+Short videos made with AI, and what I learned from making them.
 
-인스타그램: [@doldoldol.ai](https://www.instagram.com/doldoldol.ai/)
+Instagram: [@doldoldol.ai](https://www.instagram.com/doldoldol.ai/)
 
 ## Works
 
-제목을 누르면 내용과 배운 것을, 보기를 누르면 영상을 볼 수 있습니다.
-
-| No. | Title | 장르 | 길이 | 제작 | 영상 |
+| No. | Title | Genre | Length | Date | Video |
 |---|---|---|---|---|---|
-| 04 | [Ikkaku vs. Might Guy](works/04-ikkaku-vs-might-guy.md) | 팬 영상, 코믹 액션 | 36초 | 2026-12 | [보기](https://www.instagram.com/doldoldol.ai/reel/DhRvur2h8gI/) |
-| 03 | [The Adult I Dreamed Of](works/03-the-adult-i-dreamed-of.md) | 드라마 | 79초 | 2026-11 | [보기](https://www.instagram.com/doldoldol.ai/reel/DgSilPGhc6r/) |
-| 02 | [The Swordswoman and the Black Dragon](works/02-the-swordswoman-and-the-black-dragon.md) | 무협 액션 | 60초 | 2026-11 | [보기](https://www.instagram.com/doldoldol.ai/reel/DfxC-ych9y7/) |
-| 01 | [One Last Cigarette](works/01-one-last-cigarette.md) | 누아르 액션 | 60초 | 2026-11 | [보기](https://www.instagram.com/doldoldol.ai/reel/DfuBGKOBTgu/) |
+| 04 | [Ikkaku vs. Might Guy](works/04-ikkaku-vs-might-guy.md) | Fan-made, Comedy Action | 36s | 2026-12 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DhRvur2h8gI/) |
+| 03 | [The Adult I Dreamed Of](works/03-the-adult-i-dreamed-of.md) | Drama | 79s | 2026-11 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DgSilPGhc6r/) |
+| 02 | [The Swordswoman and the Black Dragon](works/02-the-swordswoman-and-the-black-dragon.md) | Wuxia Fantasy Action | 60s | 2026-11 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DfxC-ych9y7/) |
+| 01 | [One Last Cigarette](works/01-one-last-cigarette.md) | Noir Action | 60s | 2026-11 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DfuBGKOBTgu/) |
+
+## What I Learned
+
+| No. | 가장 크게 배운 점 | 전체 |
+|---|---|---|
+| 04 | 음악의 드롭은 가장 센 장면에 맞춘다. | [5가지 모두 보기](works/04-ikkaku-vs-might-guy.md#what-i-learned) |
+| 03 | 같은 공간은 길게 한 번에 만든다. | [5가지 모두 보기](works/03-the-adult-i-dreamed-of.md#what-i-learned) |
+| 02 | 곡을 먼저 고르고 장면을 짠다. | [4가지 모두 보기](works/02-the-swordswoman-and-the-black-dragon.md#what-i-learned) |
+| 01 | 배경 참고 이미지에는 사람이 없어야 한다. | [3가지 모두 보기](works/01-one-last-cigarette.md#what-i-learned) |
