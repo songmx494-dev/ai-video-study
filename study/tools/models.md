@@ -63,4 +63,4 @@ MAGI-2 Preview는 글, 영상, 소리를 한 줄로 이어 같은 트랜스포�
 7. [Sand AI, MAGI-2](https://sand.ai/blog/magi-2)
 8. [Google Cloud, Veo 3.1 프롬프트 안내](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1)
 
-[목록으로](../README.md)
+[목록으로](../../README.md)

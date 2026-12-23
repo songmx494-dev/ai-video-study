@@ -35,4 +35,4 @@
 2. [BytePlus, Seedance 2.0 프롬프트 안내](https://docs.byteplus.com/en/docs/ModelArk/seedance-2-0-prompt-guide)
 3. [Higgsfield, 업스케일러 비교](https://higgsfield.ai/blog/best-ai-video-upscalers-2026)
 
-[목록으로](../README.md)
+[목록으로](../../README.md)
