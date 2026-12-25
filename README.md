@@ -8,6 +8,7 @@ Instagram: [@doldoldol.ai](https://www.instagram.com/doldoldol.ai/)
 
 | No. | Title | Genre | Length | Date | Video |
 |---|---|---|---|---|---|
+| 05 | [The Rising Light](works/05-the-rising-light.md) | Media Art, Seamless Loop | 43s | 2026-12 | Not released |
 | 04 | [Ikkaku vs. Might Guy](works/04-ikkaku-vs-might-guy.md) | Fan-made, Comedy Action | 36s | 2026-12 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DhRvur2h8gI/) |
 | 03 | [The Adult I Dreamed Of](works/03-the-adult-i-dreamed-of.md) | Drama | 79s | 2026-11 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DgSilPGhc6r/) |
 | 02 | [The Swordswoman and the Black Dragon](works/02-the-swordswoman-and-the-black-dragon.md) | Wuxia Fantasy Action | 60s | 2026-11 | [Watch](https://www.instagram.com/doldoldol.ai/reel/DfxC-ych9y7/) |
